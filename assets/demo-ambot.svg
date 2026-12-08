@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 30" width="162" height="30" role="img" aria-label="AMBOT (WASM)  ↗">
+  <polygon points="0.75,0.75 155,0.75 161.25,7 161.25,29.25 7,29.25 0.75,23" fill="#0a0e0a" stroke="#1f361e" stroke-width="1.3"/>
+  <circle cx="14" cy="15" r="2.8" fill="#44d62c"/>
+  <text x="87" y="19.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="700" letter-spacing="0.55" fill="#dce5db">AMBOT (WASM)  ↗</text>
+</svg>

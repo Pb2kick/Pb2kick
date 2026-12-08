@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" width="220" height="42" role="img" aria-label="VIEW RÉSUMÉ  ↗">
+  <defs></defs>
+  <polygon points="0.75,0.75 211,0.75 219.25,9 219.25,41.25 9,41.25 0.75,33" fill="#0c110c" stroke="#44d62c" stroke-width="1.5"/>
+  <g transform="translate(24,12)" fill="none" stroke="#44d62c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 1h6l4 4v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/><path d="M11 1v4h4M7 9h6M7 13h4"/></g>
+  <text x="120" y="26" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#f0f3ef">VIEW RÉSUMÉ  ↗</text>
+</svg>

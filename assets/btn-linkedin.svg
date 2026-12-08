@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" width="220" height="42" role="img" aria-label="LINKEDIN  ↗">
+  <defs></defs>
+  <polygon points="0.75,0.75 211,0.75 219.25,9 219.25,41.25 9,41.25 0.75,33" fill="#0c110c" stroke="#253824" stroke-width="1.5"/>
+  <g transform="translate(36,13)" fill="#44d62c"><rect x="1" y="5" width="3" height="10" rx="0.5"/><circle cx="2.5" cy="2.3" r="1.7"/><path d="M7 5h2.8v1.4h.04c.4-.75 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.6V15h-3v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V15H7V5z"/></g>
+  <text x="120" y="26" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#e4ece3">LINKEDIN  ↗</text>
+</svg>

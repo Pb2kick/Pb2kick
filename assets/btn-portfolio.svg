@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" width="220" height="42" role="img" aria-label="PORTFOLIO  ↗">
+  <defs><style>.pdot{animation:pd 2.2s ease-in-out infinite}@keyframes pd{0%,100%{opacity:1}50%{opacity:.45}}@media(prefers-reduced-motion:reduce){.pdot{animation:none}}</style></defs>
+  <polygon points="0.75,0.75 211,0.75 219.25,9 219.25,41.25 9,41.25 0.75,33" fill="#44d62c" stroke="#68f052" stroke-width="1.5"/>
+  <circle class="pdot" cx="34" cy="21" r="4" fill="#040804"/>
+  <text x="120" y="26" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#040804">PORTFOLIO  ↗</text>
+</svg>

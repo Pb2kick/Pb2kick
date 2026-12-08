@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 42" width="220" height="42" role="img" aria-label="EMAIL ME  ↗">
+  <defs></defs>
+  <polygon points="0.75,0.75 211,0.75 219.25,9 219.25,41.25 9,41.25 0.75,33" fill="#091018" stroke="#38b6ff" stroke-width="1.5"/>
+  <g transform="translate(34,13)" fill="none" stroke="#38b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="16" height="12" rx="1.5"/><path d="m1.5 3 7.5 5.5L16.5 3"/></g>
+  <text x="120" y="26" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#f0f3ef">EMAIL ME  ↗</text>
+</svg>
